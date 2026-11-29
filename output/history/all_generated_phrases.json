@@ -26844,7 +26844,28 @@
       "transliteration": "Volim te, mama, hvala ti.",
       "category": "Family Terms",
       "generated_at": "2026-11-28T17:55:02.014197"
+    },
+    {
+      "english": "How much does this cost, today?",
+      "bosnian": "Koliko košta ovo, danas?",
+      "transliteration": "Koliko košta ovo, danas?",
+      "category": "Shopping",
+      "generated_at": "2026-11-29T02:46:03.454057"
+    },
+    {
+      "english": "Do you have this in stock?",
+      "bosnian": "Imate li ovo na stanju?",
+      "transliteration": "Imate li ovo na stanju?",
+      "category": "Shopping",
+      "generated_at": "2026-11-29T02:46:03.454070"
+    },
+    {
+      "english": "Can I pay with my card?",
+      "bosnian": "Mogu li platiti karticom?",
+      "transliteration": "Mogu li platiti karticom?",
+      "category": "Shopping",
+      "generated_at": "2026-11-29T02:46:03.454072"
     }
   ],
-  "last_updated": "2026-11-28T17:55:02.014198"
+  "last_updated": "2026-11-29T02:46:03.454074"
 }
