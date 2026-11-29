@@ -26865,7 +26865,28 @@
       "transliteration": "Mogu li platiti karticom?",
       "category": "Shopping",
       "generated_at": "2026-11-29T02:46:03.454072"
+    },
+    {
+      "english": "I study Bosnian, a little each day.",
+      "bosnian": "Učim bosanski, malo svaki dan.",
+      "transliteration": "Uchim bosanski, malo svaki dan.",
+      "category": "Education",
+      "generated_at": "2026-11-29T11:18:07.250210"
+    },
+    {
+      "english": "Can you explain that word, please?",
+      "bosnian": "Možeš li objasniti tu riječ, molim?",
+      "transliteration": "Možeš li objasniti tu riječ, molim?",
+      "category": "Education",
+      "generated_at": "2026-11-29T11:18:07.250226"
+    },
+    {
+      "english": "Let’s review the lesson, then practice.",
+      "bosnian": "Hajde da ponovimo lekciju, pa vježbamo.",
+      "transliteration": "Hajde da ponovimo lekciju, pa vježbamo.",
+      "category": "Education",
+      "generated_at": "2026-11-29T11:18:07.250227"
     }
   ],
-  "last_updated": "2026-11-29T02:46:03.454074"
+  "last_updated": "2026-11-29T11:18:07.250236"
 }
