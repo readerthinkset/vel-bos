@@ -26928,7 +26928,28 @@
       "transliteration": "Nesto je eksplodiralo u blizini, udaljite se.",
       "category": "Emergency",
       "generated_at": "2026-11-30T03:05:03.071096"
+    },
+    {
+      "english": "The zipper is a bit stuck.",
+      "bosnian": "A što je malo zaglavljen,",
+      "transliteration": "A što je malo zaglavljen",
+      "category": "Clothes",
+      "generated_at": "2026-11-30T12:43:48.582627"
+    },
+    {
+      "english": "Do you have this in black?",
+      "bosnian": "Imate li ovo u crnoj boji?",
+      "transliteration": "Imate li ovo u crnoj boji?",
+      "category": "Clothes",
+      "generated_at": "2026-11-30T12:43:48.582642"
+    },
+    {
+      "english": "These socks match my shoes well.",
+      "bosnian": "Ove čarape se dobro slažu s cipelama.",
+      "transliteration": "Ove carape se dobro slazu s cipelama.",
+      "category": "Clothes",
+      "generated_at": "2026-11-30T12:43:48.582644"
     }
   ],
-  "last_updated": "2026-11-30T03:05:03.071098"
+  "last_updated": "2026-11-30T12:43:48.582646"
 }
