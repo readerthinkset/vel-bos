@@ -26907,7 +26907,28 @@
       "transliteration": "To je bilo tačno ono što mi treba.",
       "category": "Gratitude",
       "generated_at": "2026-11-29T18:27:45.162694"
+    },
+    {
+      "english": "Call 112, something serious happened.",
+      "bosnian": "Nazovite 112, nešto se ozbiljno desilo.",
+      "transliteration": "Nazovite 112, nesto se ozbiljno desilo.",
+      "category": "Emergency",
+      "generated_at": "2026-11-30T03:05:03.071078"
+    },
+    {
+      "english": "I need help right now, please.",
+      "bosnian": "Treba mi pomoć odmah, molim vas.",
+      "transliteration": "Trebа mi pomoć odmah, molim vas.",
+      "category": "Emergency",
+      "generated_at": "2026-11-30T03:05:03.071094"
+    },
+    {
+      "english": "Something exploded nearby, get back.",
+      "bosnian": "Nešto je eksplodiralo u blizini, udaljite se.",
+      "transliteration": "Nesto je eksplodiralo u blizini, udaljite se.",
+      "category": "Emergency",
+      "generated_at": "2026-11-30T03:05:03.071096"
     }
   ],
-  "last_updated": "2026-11-29T18:27:45.162696"
+  "last_updated": "2026-11-30T03:05:03.071098"
 }
