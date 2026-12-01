@@ -26991,7 +26991,28 @@
       "transliteration": "Promijeni perspektivu, i primijeti šta se mijenja.",
       "category": "Creativity",
       "generated_at": "2026-12-01T10:20:31.955913"
+    },
+    {
+      "english": "I have three tickets for tonight.",
+      "bosnian": "Imam tri ulaznice za večeras.",
+      "transliteration": "Imam tri ulaznice za vecheras.",
+      "category": "Numbers",
+      "generated_at": "2026-12-01T21:17:45.868865"
+    },
+    {
+      "english": "Call me at six, please.",
+      "bosnian": "Nazovi me u šest, molim.",
+      "transliteration": "Nazovi me u sest, molim.",
+      "category": "Numbers",
+      "generated_at": "2026-12-01T21:17:45.868883"
+    },
+    {
+      "english": "We start in five minutes.",
+      "bosnian": "Krećemo za pet minuta.",
+      "transliteration": "Krecemo za pet minuta.",
+      "category": "Numbers",
+      "generated_at": "2026-12-01T21:17:45.868885"
     }
   ],
-  "last_updated": "2026-12-01T10:20:31.955915"
+  "last_updated": "2026-12-01T21:17:45.868886"
 }
