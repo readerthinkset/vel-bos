@@ -27159,7 +27159,28 @@
       "transliteration": "Vjetar ponovo jača",
       "category": "Weather",
       "generated_at": "2026-12-04T10:54:04.214579"
+    },
+    {
+      "english": "Drink water, throughout the day.",
+      "bosnian": "Pij vodu, tokom dana.",
+      "transliteration": "Pij voDU, toKOM daNA.",
+      "category": "Health",
+      "generated_at": "2026-12-04T18:37:16.151116"
+    },
+    {
+      "english": "Take slow breaths when stressed.",
+      "bosnian": "Udahni polako kad si pod stresom.",
+      "transliteration": "UDAHni poLAko kad si pod stresom.",
+      "category": "Health",
+      "generated_at": "2026-12-04T18:37:16.151130"
+    },
+    {
+      "english": "Eat something light, if you're tired.",
+      "bosnian": "Poješ lagano, ako si umoran.",
+      "transliteration": "PoJEŠ laGaNo, ako si uMOran.",
+      "category": "Health",
+      "generated_at": "2026-12-04T18:37:16.151132"
     }
   ],
-  "last_updated": "2026-12-04T10:54:04.214581"
+  "last_updated": "2026-12-04T18:37:16.151134"
 }
