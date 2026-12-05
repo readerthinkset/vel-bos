@@ -27222,7 +27222,28 @@
       "transliteration": "Opusti osmijeh, pusti brigu.",
       "category": "Inner Peace",
       "generated_at": "2026-12-05T11:23:47.977754"
+    },
+    {
+      "english": "Speak slowly, I'll understand you better.",
+      "bosnian": "Govori polako, razumjet ću te bolje.",
+      "transliteration": "Govori polako, razmjet ću te bolje.",
+      "category": "Purpose",
+      "generated_at": "2026-12-05T18:34:31.526099"
+    },
+    {
+      "english": "Can you help me find this place?",
+      "bosnian": "Možeš li mi pomoći da nađem ovo mjesto?",
+      "transliteration": "Možeš li mi pomoći da nađem ovo mjesto?",
+      "category": "Purpose",
+      "generated_at": "2026-12-05T18:34:31.526111"
+    },
+    {
+      "english": "Where is the bus stop, please?",
+      "bosnian": "Gdje je autobusna stanica, molim?",
+      "transliteration": "Gdje je autobusna stanica, molim?",
+      "category": "Purpose",
+      "generated_at": "2026-12-05T18:34:31.526112"
     }
   ],
-  "last_updated": "2026-12-05T11:23:47.977756"
+  "last_updated": "2026-12-05T18:34:31.526113"
 }
