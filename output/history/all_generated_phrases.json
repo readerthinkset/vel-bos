@@ -27243,7 +27243,28 @@
       "transliteration": "Gdje je autobusna stanica, molim?",
       "category": "Purpose",
       "generated_at": "2026-12-05T18:34:31.526112"
+    },
+    {
+      "english": "Take it slow, keep going.",
+      "bosnian": "Sporo, ali nastavi.",
+      "transliteration": "Sporo, ali nastavi.",
+      "category": "Confidence",
+      "generated_at": "2026-12-06T02:55:55.033857"
+    },
+    {
+      "english": "Focus on the ending, now.",
+      "bosnian": "Pazi na kraj, sad.",
+      "transliteration": "Pazi na kraj, sad.",
+      "category": "Confidence",
+      "generated_at": "2026-12-06T02:55:55.033869"
+    },
+    {
+      "english": "Say it once more, please.",
+      "bosnian": "Reci još jednom, molim te.",
+      "transliteration": "Reci još jednom, molim te.",
+      "category": "Confidence",
+      "generated_at": "2026-12-06T02:55:55.033871"
     }
   ],
-  "last_updated": "2026-12-05T18:34:31.526113"
+  "last_updated": "2026-12-06T02:55:55.033873"
 }
