@@ -27264,7 +27264,28 @@
       "transliteration": "Reci još jednom, molim te.",
       "category": "Confidence",
       "generated_at": "2026-12-06T02:55:55.033871"
+    },
+    {
+      "english": "I need more storage on this device.",
+      "bosnian": "Trebam više prostora za pohranu na uređaju.",
+      "transliteration": "Trebam vishe prostora za pohranu na uredjaju.",
+      "category": "Technology",
+      "generated_at": "2026-12-06T11:14:48.714420"
+    },
+    {
+      "english": "This update actually improved my battery life.",
+      "bosnian": "Ova nadogradnja mi je stvarno produljila bateriju.",
+      "transliteration": "Ova nadogradnja mi je stvarno produljila bateriju.",
+      "category": "Technology",
+      "generated_at": "2026-12-06T11:14:48.714436"
+    },
+    {
+      "english": "My phone camera focuses much faster now.",
+      "bosnian": "Moja kamera na telefonu se sada brže fokusira.",
+      "transliteration": "Moja kamera na telefonu se sada brže fokusira.",
+      "category": "Technology",
+      "generated_at": "2026-12-06T11:14:48.714437"
     }
   ],
-  "last_updated": "2026-12-06T02:55:55.033873"
+  "last_updated": "2026-12-06T11:14:48.714439"
 }
