@@ -27411,7 +27411,28 @@
       "transliteration": "Opustite ramena, uspravite se.",
       "category": "Balance",
       "generated_at": "2026-12-08T13:51:01.356650"
+    },
+    {
+      "english": "That burek, tastes incredible, hot.",
+      "bosnian": "Taj burek, nevjerovatno je ukusan, topao.",
+      "transliteration": "Taj burek, nevyjerovatno je ukusan, topao.",
+      "category": "Food",
+      "generated_at": "2026-12-08T21:41:09.863655"
+    },
+    {
+      "english": "Try this spanakopita, it’s buttery.",
+      "bosnian": "Probaj ovu spanakopitu, baš je puterasta.",
+      "transliteration": "Probaj ovu spanakopitu, baš je puterasta.",
+      "category": "Food",
+      "generated_at": "2026-12-08T21:41:09.863671"
+    },
+    {
+      "english": "Wow, this sarma smells amazing.",
+      "bosnian": "Uf, ova sarma miriše predobro.",
+      "transliteration": "Uf, ova sarma mirise predobro.",
+      "category": "Food",
+      "generated_at": "2026-12-08T21:41:09.863673"
     }
   ],
-  "last_updated": "2026-12-08T13:51:01.356653"
+  "last_updated": "2026-12-08T21:41:09.863675"
 }
