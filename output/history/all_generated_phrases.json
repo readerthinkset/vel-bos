@@ -27432,7 +27432,28 @@
       "transliteration": "Uf, ova sarma mirise predobro.",
       "category": "Food",
       "generated_at": "2026-12-08T21:41:09.863673"
+    },
+    {
+      "english": "Hi, do you have any sale items?",
+      "bosnian": "Zdravo, imate li artikle na popustu?",
+      "transliteration": "Zdravo, imate li artikle na popustu?",
+      "category": "Shopping",
+      "generated_at": "2026-12-09T06:19:28.267697"
+    },
+    {
+      "english": "Can I check the price, please?",
+      "bosnian": "Možete li provjeriti cijenu, molim vas?",
+      "transliteration": "Možete li provjeriti cijenu, molim vas?",
+      "category": "Shopping",
+      "generated_at": "2026-12-09T06:19:28.267715"
+    },
+    {
+      "english": "What colors do you have in stock?",
+      "bosnian": "Koje boje imate na stanju?",
+      "transliteration": "Koje boje imate na stanju?",
+      "category": "Shopping",
+      "generated_at": "2026-12-09T06:19:28.267716"
     }
   ],
-  "last_updated": "2026-12-08T21:41:09.863675"
+  "last_updated": "2026-12-09T06:19:28.267718"
 }
