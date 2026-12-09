@@ -27453,7 +27453,28 @@
       "transliteration": "Koje boje imate na stanju?",
       "category": "Shopping",
       "generated_at": "2026-12-09T06:19:28.267716"
+    },
+    {
+      "english": "Where can I get a taxi?",
+      "bosnian": "Gdje mogu naći taksi?",
+      "transliteration": "Gdje mogu naci taksi?",
+      "category": "Travel",
+      "generated_at": "2026-12-09T15:47:21.526500"
+    },
+    {
+      "english": "How much for a taxi ride?",
+      "bosnian": "Koliko košta vožnja taksijem?",
+      "transliteration": "Koliko kosta voznja taksijem?",
+      "category": "Travel",
+      "generated_at": "2026-12-09T15:47:21.526512"
+    },
+    {
+      "english": "Is there a restroom nearby?",
+      "bosnian": "Ima li negdje blizu toalet?",
+      "transliteration": "Ima li negdje blizu toalet?",
+      "category": "Travel",
+      "generated_at": "2026-12-09T15:47:21.526514"
     }
   ],
-  "last_updated": "2026-12-09T06:19:28.267718"
+  "last_updated": "2026-12-09T15:47:21.526531"
 }
