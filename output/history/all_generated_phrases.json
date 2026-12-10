@@ -27474,7 +27474,28 @@
       "transliteration": "Ima li negdje blizu toalet?",
       "category": "Travel",
       "generated_at": "2026-12-09T15:47:21.526514"
+    },
+    {
+      "english": "I’m choking, please help me quickly.",
+      "bosnian": "Gušim se, molim vas, brzo pomozite.",
+      "transliteration": "Gušim se, molim vas, brzo pomozite.",
+      "category": "Emergency",
+      "generated_at": "2026-12-10T00:31:01.667288"
+    },
+    {
+      "english": "Call 112. I’m having chest pain.",
+      "bosnian": "Pozovite 112. Imam bol u prsima.",
+      "transliteration": "Pozovite 112. Imam bol u prsima.",
+      "category": "Emergency",
+      "generated_at": "2026-12-10T00:31:01.667304"
+    },
+    {
+      "english": "My stomach is cramping, it hurts badly.",
+      "bosnian": "Grče mi se stomak, jako boli.",
+      "transliteration": "Grče mi se stomak, jako boli.",
+      "category": "Emergency",
+      "generated_at": "2026-12-10T00:31:01.667307"
     }
   ],
-  "last_updated": "2026-12-09T15:47:21.526531"
+  "last_updated": "2026-12-10T00:31:01.667309"
 }
