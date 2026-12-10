@@ -27516,7 +27516,28 @@
       "transliteration": "Nastavi dalje, korak po korak.",
       "category": "Positive Life",
       "generated_at": "2026-12-10T10:06:19.741411"
+    },
+    {
+      "english": "Thank you for listening to me.",
+      "bosnian": "Hvala ti što si me saslušao",
+      "transliteration": "Hvala ti što si me saslušao/la.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-10T17:32:43.312680"
+    },
+    {
+      "english": "I really appreciate your help today.",
+      "bosnian": "Stvarno cijenim tvoju pomoć danas.",
+      "transliteration": "Stvarno cijenim tvoju pomoć danas.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-10T17:32:43.312691"
+    },
+    {
+      "english": "Thanks for the quick response.",
+      "bosnian": "Hvala na brzom odgovoru.",
+      "transliteration": "Hvala na brzom odgovoru.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-10T17:32:43.312693"
     }
   ],
-  "last_updated": "2026-12-10T10:06:19.741414"
+  "last_updated": "2026-12-10T17:32:43.312695"
 }
