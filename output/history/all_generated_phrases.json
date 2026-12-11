@@ -27558,7 +27558,28 @@
       "transliteration": "Na kružnom, uzmi drugi izlaz",
       "category": "Directions",
       "generated_at": "2026-12-11T03:00:17.997391"
+    },
+    {
+      "english": "Keep your eyes on the ball.",
+      "bosnian": "Drži oči na lopti.",
+      "transliteration": "Drži oči na lopti.",
+      "category": "Sports",
+      "generated_at": "2026-12-11T11:18:36.881189"
+    },
+    {
+      "english": "Stay calm, make the next move.",
+      "bosnian": "Budi miran, napravi sljedeći potez.",
+      "transliteration": "Budi miran, napravi sljedeći potez.",
+      "category": "Sports",
+      "generated_at": "2026-12-11T11:18:36.881204"
+    },
+    {
+      "english": "Work hard now, celebrate later.",
+      "bosnian": "Radi jako sada, slavi kasnije.",
+      "transliteration": "Radi jako sada, slavi kasnije.",
+      "category": "Sports",
+      "generated_at": "2026-12-11T11:18:36.881206"
     }
   ],
-  "last_updated": "2026-12-11T03:00:17.997393"
+  "last_updated": "2026-12-11T11:18:36.881207"
 }
