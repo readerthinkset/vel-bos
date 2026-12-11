@@ -27537,7 +27537,28 @@
       "transliteration": "Hvala na brzom odgovoru.",
       "category": "Gratitude",
       "generated_at": "2026-12-10T17:32:43.312693"
+    },
+    {
+      "english": "Go straight ahead, then stop here.",
+      "bosnian": "Idi pravo naprijed, pa stani ovdje.",
+      "transliteration": "Idi pravo naprijed, pa stani ovdje",
+      "category": "Directions",
+      "generated_at": "2026-12-11T03:00:17.997376"
+    },
+    {
+      "english": "Turn left at the traffic light.",
+      "bosnian": "Skreni lijevo na semaforu.",
+      "transliteration": "Skreni lijevo na semaforu",
+      "category": "Directions",
+      "generated_at": "2026-12-11T03:00:17.997389"
+    },
+    {
+      "english": "At the roundabout, take the second exit.",
+      "bosnian": "Na kružnom, uzmi drugi izlaz.",
+      "transliteration": "Na kružnom, uzmi drugi izlaz",
+      "category": "Directions",
+      "generated_at": "2026-12-11T03:00:17.997391"
     }
   ],
-  "last_updated": "2026-12-10T17:32:43.312695"
+  "last_updated": "2026-12-11T03:00:17.997393"
 }
