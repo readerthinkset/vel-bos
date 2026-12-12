@@ -27642,7 +27642,28 @@
       "transliteration": "Moje čizme su opet udobne",
       "category": "Clothes",
       "generated_at": "2026-12-12T11:40:40.156832"
+    },
+    {
+      "english": "Dad, I miss you so much.",
+      "bosnian": "Tata, tako te mi nedostaješ.",
+      "transliteration": "Tata, tako te mi nedostaješ.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-12T17:35:39.570719"
+    },
+    {
+      "english": "Mom, can you call me later?",
+      "bosnian": "Mama, možeš li me nazvati kasnije?",
+      "transliteration": "Mama, možeš li me nazvati kasnije?",
+      "category": "Family Terms",
+      "generated_at": "2026-12-12T17:35:39.570735"
+    },
+    {
+      "english": "Grandma, your hugs always make my day.",
+      "bosnian": "Baka, tvoji zagrljaji uvijek uljepšaju dan.",
+      "transliteration": "Baka, tvoji zagrljaji uvijek uljepšaju dan.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-12T17:35:39.570736"
     }
   ],
-  "last_updated": "2026-12-12T11:40:40.156834"
+  "last_updated": "2026-12-12T17:35:39.570738"
 }
