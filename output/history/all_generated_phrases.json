@@ -27621,7 +27621,28 @@
       "transliteration": "Tvoja nada je važna, i danas.",
       "category": "Hope",
       "generated_at": "2026-12-12T03:00:01.926992"
+    },
+    {
+      "english": "I need a jacket for tomorrow.",
+      "bosnian": "Treba mi jakna za sutra.",
+      "transliteration": "Treba mi jakna za sutra",
+      "category": "Clothes",
+      "generated_at": "2026-12-12T11:40:40.156818"
+    },
+    {
+      "english": "Where can I try these on?",
+      "bosnian": "Gdje mogu probati ovo?",
+      "transliteration": "Gdje mogu probati ovo",
+      "category": "Clothes",
+      "generated_at": "2026-12-12T11:40:40.156830"
+    },
+    {
+      "english": "My boots are finally comfortable again.",
+      "bosnian": "Moje čizme su opet udobne.",
+      "transliteration": "Moje čizme su opet udobne",
+      "category": "Clothes",
+      "generated_at": "2026-12-12T11:40:40.156832"
     }
   ],
-  "last_updated": "2026-12-12T03:00:01.926993"
+  "last_updated": "2026-12-12T11:40:40.156834"
 }
