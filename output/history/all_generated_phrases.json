@@ -27684,7 +27684,28 @@
       "transliteration": "Uspijevaš, baš tako.",
       "category": "Common Expressions",
       "generated_at": "2026-12-13T01:44:13.057964"
+    },
+    {
+      "english": "In a little while, we’ll leave.",
+      "bosnian": "Ubrzo ćemo krenuti.",
+      "transliteration": "Ubrzo ćemo krenuti.",
+      "category": "Time",
+      "generated_at": "2026-12-13T09:24:11.801927"
+    },
+    {
+      "english": "For now, take your time.",
+      "bosnian": "Za sada, uzmi vremena.",
+      "transliteration": "Za sada, uzmi vremena.",
+      "category": "Time",
+      "generated_at": "2026-12-13T09:24:11.801941"
+    },
+    {
+      "english": "Right now, it’s almost ready.",
+      "bosnian": "Sad je skoro gotovo.",
+      "transliteration": "Sad je skoro gotovo.",
+      "category": "Time",
+      "generated_at": "2026-12-13T09:24:11.801942"
     }
   ],
-  "last_updated": "2026-12-13T01:44:13.057966"
+  "last_updated": "2026-12-13T09:24:11.801944"
 }
