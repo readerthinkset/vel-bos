@@ -27747,7 +27747,28 @@
       "transliteration": "Zatvori oči, opusti lice.",
       "category": "Body Parts",
       "generated_at": "2026-12-14T01:31:44.645778"
+    },
+    {
+      "english": "Keep going, you’re getting better fast.",
+      "bosnian": "Nastavi dalje, sve brže napreduješ.",
+      "transliteration": "Nastavi dalje, sve brže napreduješ",
+      "category": "Success",
+      "generated_at": "2026-12-14T09:48:35.244380"
+    },
+    {
+      "english": "Great job, now try one more time.",
+      "bosnian": "Odlično, pokušaj još jednom.",
+      "transliteration": "Odlično, pokušaj još jednom",
+      "category": "Success",
+      "generated_at": "2026-12-14T09:48:35.244397"
+    },
+    {
+      "english": "You’re building confidence, one sentence at once.",
+      "bosnian": "Gradiš samopouzdanje, kroz jednu po jednu rečenicu.",
+      "transliteration": "Gradiš samopouzdanje, kroz jednu po jednu rečenicu",
+      "category": "Success",
+      "generated_at": "2026-12-14T09:48:35.244400"
     }
   ],
-  "last_updated": "2026-12-14T01:31:44.645779"
+  "last_updated": "2026-12-14T09:48:35.244402"
 }
