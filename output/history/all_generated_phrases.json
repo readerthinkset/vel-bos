@@ -27726,7 +27726,28 @@
       "transliteration": "Smiriš me tako brzo.",
       "category": "Relationships",
       "generated_at": "2026-12-13T16:54:20.657153"
+    },
+    {
+      "english": "Touch your ear, lightly now.",
+      "bosnian": "Dodirni svoje uho, lagano sada.",
+      "transliteration": "Dodirni svoje uho, lagano sada.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-14T01:31:44.645763"
+    },
+    {
+      "english": "Raise your eyebrows, just a bit.",
+      "bosnian": "Podigni obrve, malo.",
+      "transliteration": "Podigni obrve, malo.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-14T01:31:44.645776"
+    },
+    {
+      "english": "Close your eyes, relax the face.",
+      "bosnian": "Zatvori oči, opusti lice.",
+      "transliteration": "Zatvori oči, opusti lice.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-14T01:31:44.645778"
     }
   ],
-  "last_updated": "2026-12-13T16:54:20.657155"
+  "last_updated": "2026-12-14T01:31:44.645779"
 }
