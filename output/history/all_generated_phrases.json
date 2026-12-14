@@ -27768,7 +27768,28 @@
       "transliteration": "Gradiš samopouzdanje, kroz jednu po jednu rečenicu",
       "category": "Success",
       "generated_at": "2026-12-14T09:48:35.244400"
+    },
+    {
+      "english": "Play it again, right from the start.",
+      "bosnian": "Pusti opet, od početka.",
+      "transliteration": "Pusti opet, od početka.",
+      "category": "Music",
+      "generated_at": "2026-12-14T18:16:30.671336"
+    },
+    {
+      "english": "Turn the volume down, please.",
+      "bosnian": "Smanji glasnoću, molim te.",
+      "transliteration": "Smanji glasnoću, molim te.",
+      "category": "Music",
+      "generated_at": "2026-12-14T18:16:30.671350"
+    },
+    {
+      "english": "That chord sounds so familiar.",
+      "bosnian": "Taj akord zvuči baš poznato.",
+      "transliteration": "Taj akord zvuči baš poznato.",
+      "category": "Music",
+      "generated_at": "2026-12-14T18:16:30.671352"
     }
   ],
-  "last_updated": "2026-12-14T09:48:35.244402"
+  "last_updated": "2026-12-14T18:16:30.671353"
 }
