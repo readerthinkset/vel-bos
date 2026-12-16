@@ -27852,7 +27852,28 @@
       "transliteration": "Danas ću krenuti s jednostavnim rečenicama.",
       "category": "Purpose",
       "generated_at": "2026-12-15T22:28:47.048650"
+    },
+    {
+      "english": "Hi, it’s great to see you.",
+      "bosnian": "Zdravo, baš mi je drago da te vidim.",
+      "transliteration": "Zdravo, baš mi je drago da te vidim.",
+      "category": "Greetings",
+      "generated_at": "2026-12-16T04:38:49.351361"
+    },
+    {
+      "english": "Hello! How’s everything going for you?",
+      "bosnian": "Bok! Kako ti ide sve ovih dana?",
+      "transliteration": "Bok! Kako ti ide sve ovih dana?",
+      "category": "Greetings",
+      "generated_at": "2026-12-16T04:38:49.351379"
+    },
+    {
+      "english": "Hey, welcome back, good to see you!",
+      "bosnian": "Hej, vraćaš se, baš je dobro vidjeti te!",
+      "transliteration": "Hej, vraćaš se, baš je dobro vidjeti te!",
+      "category": "Greetings",
+      "generated_at": "2026-12-16T04:38:49.351381"
     }
   ],
-  "last_updated": "2026-12-15T22:28:47.048652"
+  "last_updated": "2026-12-16T04:38:49.351383"
 }
