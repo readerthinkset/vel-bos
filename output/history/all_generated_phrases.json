@@ -28020,7 +28020,28 @@
       "transliteration": "Želim te baš ovdje, sada.",
       "category": "Love",
       "generated_at": "2026-12-18T01:07:29.653609"
+    },
+    {
+      "english": "Good evening, are you free now?",
+      "bosnian": "Dobro veče, imaš li vremena sada?",
+      "transliteration": "Dobro veche, imash li vremena sada?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-18T09:01:49.294959"
+    },
+    {
+      "english": "I’m looking for the pharmacy nearby.",
+      "bosnian": "Tražim obližnju apoteku.",
+      "transliteration": "Trazhim oblizhnju apoteku",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-18T09:01:49.294977"
+    },
+    {
+      "english": "Where is the nearest supermarket?",
+      "bosnian": "Gdje je najbliži supermarket?",
+      "transliteration": "Gdje je najblizhi supermarket?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-18T09:01:49.294979"
     }
   ],
-  "last_updated": "2026-12-18T01:07:29.653611"
+  "last_updated": "2026-12-18T09:01:49.294981"
 }
