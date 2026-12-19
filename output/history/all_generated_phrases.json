@@ -28083,7 +28083,28 @@
       "transliteration": "Koliko košta jedno piće ovdje?",
       "category": "Travel",
       "generated_at": "2026-12-19T00:59:54.153834"
+    },
+    {
+      "english": "Know your budget, before you shop.",
+      "bosnian": "Znaš svoj budžet, prije nego kupuješ.",
+      "transliteration": "Znaš svoj budžet, prije nego kupuješ.",
+      "category": "Finance",
+      "generated_at": "2026-12-19T08:50:19.459131"
+    },
+    {
+      "english": "Check your account, before buying anything.",
+      "bosnian": "Provjeri račun, prije svake kupovine.",
+      "transliteration": "Provjeri račun, prije svake kupovine.",
+      "category": "Finance",
+      "generated_at": "2026-12-19T08:50:19.459145"
+    },
+    {
+      "english": "Pay bills first, then enjoy the rest.",
+      "bosnian": "Plati račune prvo, pa uživaj.",
+      "transliteration": "Plati račune prvo, pa uživaj.",
+      "category": "Finance",
+      "generated_at": "2026-12-19T08:50:19.459147"
     }
   ],
-  "last_updated": "2026-12-19T00:59:54.153836"
+  "last_updated": "2026-12-19T08:50:19.459148"
 }
