@@ -28062,7 +28062,28 @@
       "transliteration": "Nađi ravnotežu, opusti vilicu.",
       "category": "Balance",
       "generated_at": "2026-12-18T16:01:32.837469"
+    },
+    {
+      "english": "Where can I buy a sim card?",
+      "bosnian": "Gdje mogu kupiti SIM karticu?",
+      "transliteration": "Gdje mogu kupiti SIM karticu?",
+      "category": "Travel",
+      "generated_at": "2026-12-19T00:59:54.153817"
+    },
+    {
+      "english": "Is there free Wi-Fi around here?",
+      "bosnian": "Ima li ovdje besplatan Wi-Fi?",
+      "transliteration": "Ima li ovdje besplatan Wi-Fi?",
+      "category": "Travel",
+      "generated_at": "2026-12-19T00:59:54.153832"
+    },
+    {
+      "english": "How much is a single drink here?",
+      "bosnian": "Koliko košta jedno piće ovdje?",
+      "transliteration": "Koliko košta jedno piće ovdje?",
+      "category": "Travel",
+      "generated_at": "2026-12-19T00:59:54.153834"
     }
   ],
-  "last_updated": "2026-12-18T16:01:32.837472"
+  "last_updated": "2026-12-19T00:59:54.153836"
 }
