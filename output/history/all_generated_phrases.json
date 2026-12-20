@@ -28146,7 +28146,28 @@
       "transliteration": "Iskoristi prostor, pa na gol.",
       "category": "Sports",
       "generated_at": "2026-12-20T00:19:19.981302"
+    },
+    {
+      "english": "Good job, I’m proud of you.",
+      "bosnian": "Bravo, ponosan sam na tebe.",
+      "transliteration": "Bra-vo, po-no-san sam na te-be.",
+      "category": "Kindness",
+      "generated_at": "2026-12-20T08:55:28.969445"
+    },
+    {
+      "english": "Thank you for being so patient.",
+      "bosnian": "Hvala ti što si tako strpljiv",
+      "transliteration": "Hva-la ti što si ta-ko str-pljiv/a.",
+      "category": "Kindness",
+      "generated_at": "2026-12-20T08:55:28.969458"
+    },
+    {
+      "english": "That was really considerate of you.",
+      "bosnian": "Baš je bilo pažljivo od tebe.",
+      "transliteration": "Baš je bi-lo pa-žlji-vo od te-be.",
+      "category": "Kindness",
+      "generated_at": "2026-12-20T08:55:28.969460"
     }
   ],
-  "last_updated": "2026-12-20T00:19:19.981303"
+  "last_updated": "2026-12-20T08:55:28.969462"
 }
