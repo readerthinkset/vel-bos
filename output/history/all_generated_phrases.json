@@ -28188,7 +28188,28 @@
       "transliteration": "Materijal djeluje glatkoi rashlađuje.",
       "category": "Clothes",
       "generated_at": "2026-12-20T15:30:36.818941"
+    },
+    {
+      "english": "The aroma makes me hungry right away.",
+      "bosnian": "Aroma me odmah natjera da ogladnim.",
+      "transliteration": "Aroma me odma natjera da ogladnim.",
+      "category": "Food",
+      "generated_at": "2026-12-21T00:52:32.405944"
+    },
+    {
+      "english": "This bread is warm and fragrant.",
+      "bosnian": "Ovaj kruh je topao i mirisan.",
+      "transliteration": "Ovaj kruh je topaoi mirisan.",
+      "category": "Food",
+      "generated_at": "2026-12-21T00:52:32.405958"
+    },
+    {
+      "english": "I love how juicy this meat is.",
+      "bosnian": "Volim koliko je ovo meso sočno.",
+      "transliteration": "Volim koliko je ovo meso sočno.",
+      "category": "Food",
+      "generated_at": "2026-12-21T00:52:32.405960"
     }
   ],
-  "last_updated": "2026-12-20T15:30:36.818942"
+  "last_updated": "2026-12-21T00:52:32.405962"
 }
