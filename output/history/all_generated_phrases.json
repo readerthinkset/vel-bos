@@ -28230,7 +28230,28 @@
       "transliteration": "Skuham kafu, i čekam.",
       "category": "Daily Routine",
       "generated_at": "2026-12-21T09:56:49.988189"
+    },
+    {
+      "english": "Time flies, take it slow today.",
+      "bosnian": "Vrijeme leti, uspori danas, molim te.",
+      "transliteration": "Vriјeme leti, uspori danas, molim te.",
+      "category": "Time",
+      "generated_at": "2026-12-21T19:39:23.858853"
+    },
+    {
+      "english": "I’ll be there soon, just wait.",
+      "bosnian": "Doći ću uskoro, samo čekaj.",
+      "transliteration": "Doći ću uskoro, samo čekaj.",
+      "category": "Time",
+      "generated_at": "2026-12-21T19:39:23.858873"
+    },
+    {
+      "english": "How much time do we have left?",
+      "bosnian": "Koliko nam još vremena preostaje?",
+      "transliteration": "Koliko nam još vremena preostaje?",
+      "category": "Time",
+      "generated_at": "2026-12-21T19:39:23.858875"
     }
   ],
-  "last_updated": "2026-12-21T09:56:49.988191"
+  "last_updated": "2026-12-21T19:39:23.858878"
 }
