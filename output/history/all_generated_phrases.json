@@ -28209,7 +28209,28 @@
       "transliteration": "Volim koliko je ovo meso sočno.",
       "category": "Food",
       "generated_at": "2026-12-21T00:52:32.405960"
+    },
+    {
+      "english": "I check my phone, just quickly.",
+      "bosnian": "Provjerim telefon, samo na kratko.",
+      "transliteration": "Provjerim telefon, samo na kratko.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-21T09:56:49.988170"
+    },
+    {
+      "english": "I take a shower, then dress.",
+      "bosnian": "Istuširam se, pa se obučem.",
+      "transliteration": "Istuširam se, pa se obučem.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-21T09:56:49.988187"
+    },
+    {
+      "english": "I brew coffee, and wait.",
+      "bosnian": "Skuham kafu, i čekam.",
+      "transliteration": "Skuham kafu, i čekam.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-21T09:56:49.988189"
     }
   ],
-  "last_updated": "2026-12-21T00:52:32.405962"
+  "last_updated": "2026-12-21T09:56:49.988191"
 }
