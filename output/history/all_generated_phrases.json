@@ -28272,7 +28272,28 @@
       "transliteration": "Re-cii-Pak, bi-ćeš sve BO-lji.",
       "category": "Motivation",
       "generated_at": "2026-12-22T02:58:38.183051"
+    },
+    {
+      "english": "I need one more number, please.",
+      "bosnian": "Treba mi još jedan broj, molim.",
+      "transliteration": "Treba mi jos jedan broj, molim.",
+      "category": "Numbers",
+      "generated_at": "2026-12-22T09:44:10.455702"
+    },
+    {
+      "english": "Can you count to ten with me?",
+      "bosnian": "Možeš li brojati do deset, sa mnom?",
+      "transliteration": "Možeš li brojati do deset, sa mnom?",
+      "category": "Numbers",
+      "generated_at": "2026-12-22T09:44:10.455717"
+    },
+    {
+      "english": "Write seven down, then check it.",
+      "bosnian": "Zapiši sedam, zatim provjeri.",
+      "transliteration": "Zapiši sedam, zatim provjeri.",
+      "category": "Numbers",
+      "generated_at": "2026-12-22T09:44:10.455718"
     }
   ],
-  "last_updated": "2026-12-22T02:58:38.183053"
+  "last_updated": "2026-12-22T09:44:10.455720"
 }
