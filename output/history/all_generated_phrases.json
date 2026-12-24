@@ -28377,7 +28377,28 @@
       "transliteration": "Jedite polako, brže ćete se zasititi.",
       "category": "Health",
       "generated_at": "2026-12-24T02:07:43.667376"
+    },
+    {
+      "english": "I’ll try, even when it’s hard.",
+      "bosnian": "Pokušat ću, i kad je teško.",
+      "transliteration": "Pokushat cu, i kad je tesko.",
+      "category": "Growth",
+      "generated_at": "2026-12-24T09:41:55.691347"
+    },
+    {
+      "english": "Today, I speak slowly and clearly.",
+      "bosnian": "Danas govorim polako i jasno.",
+      "transliteration": "Danas govorim polakoi jasno.",
+      "category": "Growth",
+      "generated_at": "2026-12-24T09:41:55.691363"
+    },
+    {
+      "english": "I listen, then answer with one word.",
+      "bosnian": "Slušam, pa odgovorim jednom riječju.",
+      "transliteration": "Slusham, pa odgovorim jednom rijecju.",
+      "category": "Growth",
+      "generated_at": "2026-12-24T09:41:55.691365"
     }
   ],
-  "last_updated": "2026-12-24T02:07:43.667378"
+  "last_updated": "2026-12-24T09:41:55.691368"
 }
