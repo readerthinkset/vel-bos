@@ -28419,7 +28419,28 @@
       "transliteration": "Puštam taj stres da ode.",
       "category": "Feelings",
       "generated_at": "2026-12-24T16:58:38.223425"
+    },
+    {
+      "english": "Mom, please sit with me a moment.",
+      "bosnian": "Mama, možeš li sjesti sa mnom na trenutak?",
+      "transliteration": "Ma-ma, mo-žeš li sjes-ti sa mnnom na tren-u-tak?",
+      "category": "Family Terms",
+      "generated_at": "2026-12-25T02:01:43.144494"
+    },
+    {
+      "english": "Dad, can we go out today?",
+      "bosnian": "Tata, možemo li danas izaći?",
+      "transliteration": "Ta-ta, mo-že-mo li da-nas iza-ći?",
+      "category": "Family Terms",
+      "generated_at": "2026-12-25T02:01:43.144505"
+    },
+    {
+      "english": "I call you, Mom, when I’m free.",
+      "bosnian": "Javit ću ti, mama, kad budem slobodan.",
+      "transliteration": "Ja-vit ću ti, ma-ma, kad bu-dem slo-bod-an.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-25T02:01:43.144507"
     }
   ],
-  "last_updated": "2026-12-24T16:58:38.223428"
+  "last_updated": "2026-12-25T02:01:43.144508"
 }
