@@ -28440,7 +28440,28 @@
       "transliteration": "Ja-vit ću ti, ma-ma, kad bu-dem slo-bod-an.",
       "category": "Family Terms",
       "generated_at": "2026-12-25T02:01:43.144507"
+    },
+    {
+      "english": "Turn off Bluetooth, to save battery.",
+      "bosnian": "Isključi Bluetooth, da sačuvaš bateriju.",
+      "transliteration": "Iskjuči Bluetooth, da sačuvaš bateriju.",
+      "category": "Technology",
+      "generated_at": "2026-12-25T09:43:46.215996"
+    },
+    {
+      "english": "I forgot my password, again.",
+      "bosnian": "Zaboravio sam šifru, opet.",
+      "transliteration": "Zaboravio sam šifru, opet.",
+      "category": "Technology",
+      "generated_at": "2026-12-25T09:43:46.216008"
+    },
+    {
+      "english": "Can you send the file here?",
+      "bosnian": "Možeš li poslati fajl ovdje?",
+      "transliteration": "Možeš li poslati fajl ovdje?",
+      "category": "Technology",
+      "generated_at": "2026-12-25T09:43:46.216010"
     }
   ],
-  "last_updated": "2026-12-25T02:01:43.144508"
+  "last_updated": "2026-12-25T09:43:46.216012"
 }
