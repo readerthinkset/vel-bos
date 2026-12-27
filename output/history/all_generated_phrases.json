@@ -28545,7 +28545,28 @@
       "transliteration": "Kako se ovo kaže na bosanskom?",
       "category": "Purpose",
       "generated_at": "2026-12-26T15:59:53.946226"
+    },
+    {
+      "english": "Do you have something for winter?",
+      "bosnian": "Imate li nešto za zimu?",
+      "transliteration": "Imate li nešto za zimu?",
+      "category": "Shopping",
+      "generated_at": "2026-12-27T01:08:37.841839"
+    },
+    {
+      "english": "What’s the price for this item?",
+      "bosnian": "Kolika je cijena za ovaj artikl?",
+      "transliteration": "Kolika je cijena za ovaj artikl?",
+      "category": "Shopping",
+      "generated_at": "2026-12-27T01:08:37.841858"
+    },
+    {
+      "english": "Do you have it in black?",
+      "bosnian": "Imate li ga u crnoj boji?",
+      "transliteration": "Imate li ga u crnoj boji?",
+      "category": "Shopping",
+      "generated_at": "2026-12-27T01:08:37.841861"
     }
   ],
-  "last_updated": "2026-12-26T15:59:53.946228"
+  "last_updated": "2026-12-27T01:08:37.841863"
 }
