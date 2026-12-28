@@ -28629,7 +28629,28 @@
       "transliteration": "Pravi greške tiho, pa ih ispravi.",
       "category": "Wisdom",
       "generated_at": "2026-12-28T01:52:41.353243"
+    },
+    {
+      "english": "Go straight, then slow down here.",
+      "bosnian": "Idi ravno, pa ovdje uspori.",
+      "transliteration": "Idi ravno, pa ovdje uspori.",
+      "category": "Directions",
+      "generated_at": "2026-12-28T10:41:32.477784"
+    },
+    {
+      "english": "Turn left after the pharmacy.",
+      "bosnian": "Skreni lijevo nakon apoteke.",
+      "transliteration": "Skreni lijevo nakon apoteke.",
+      "category": "Directions",
+      "generated_at": "2026-12-28T10:41:32.477800"
+    },
+    {
+      "english": "Take the next street on your right.",
+      "bosnian": "Uhvati sljedeću ulicu s desne strane.",
+      "transliteration": "Uhvati sljedeću ulicu s desne strane.",
+      "category": "Directions",
+      "generated_at": "2026-12-28T10:41:32.477801"
     }
   ],
-  "last_updated": "2026-12-28T01:52:41.353245"
+  "last_updated": "2026-12-28T10:41:32.477802"
 }
