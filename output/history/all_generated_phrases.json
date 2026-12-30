@@ -28776,7 +28776,28 @@
       "transliteration": "Stoj chvrsto, bez dizanja glasa.",
       "category": "Courage",
       "generated_at": "2026-12-30T10:10:10.850964"
+    },
+    {
+      "english": "Slow is fine, keep going.",
+      "bosnian": "Sporo je u redu, nastavi.",
+      "transliteration": "Spó-ro je u re-du, nas-ta-vi.",
+      "category": "Patience",
+      "generated_at": "2026-12-30T17:26:06.931368"
+    },
+    {
+      "english": "Give it time, it will settle.",
+      "bosnian": "Daj mu vremena, smirit će se.",
+      "transliteration": "Daj mu vre-me-na, smi-rit će se.",
+      "category": "Patience",
+      "generated_at": "2026-12-30T17:26:06.931383"
+    },
+    {
+      "english": "Take your time, you’re not late.",
+      "bosnian": "Imaš vremena, nisi kasnio.",
+      "transliteration": "I-maš vre-me-na, ni-si ka-sni-o.",
+      "category": "Patience",
+      "generated_at": "2026-12-30T17:26:06.931384"
     }
   ],
-  "last_updated": "2026-12-30T10:10:10.850966"
+  "last_updated": "2026-12-30T17:26:06.931386"
 }
