@@ -28755,7 +28755,28 @@
       "transliteration": "Danas imamo jak vjetar.",
       "category": "Weather",
       "generated_at": "2026-12-30T02:22:14.827050"
+    },
+    {
+      "english": "Do it, even if it scares you.",
+      "bosnian": "Učini to, iako te plaši.",
+      "transliteration": "Uchini to, iako te plaši.",
+      "category": "Courage",
+      "generated_at": "2026-12-30T10:10:10.850951"
+    },
+    {
+      "english": "Say what matters, then move on.",
+      "bosnian": "Reci ono što je važno, pa dalje.",
+      "transliteration": "Reci ono što je važno, pa dalje.",
+      "category": "Courage",
+      "generated_at": "2026-12-30T10:10:10.850962"
+    },
+    {
+      "english": "Hold your ground, without raising your voice.",
+      "bosnian": "Stoj čvrsto, bez dizanja glasa.",
+      "transliteration": "Stoj chvrsto, bez dizanja glasa.",
+      "category": "Courage",
+      "generated_at": "2026-12-30T10:10:10.850964"
     }
   ],
-  "last_updated": "2026-12-30T02:22:14.827053"
+  "last_updated": "2026-12-30T10:10:10.850966"
 }
