@@ -28734,7 +28734,28 @@
       "transliteration": "Ugljeno-siva izgleda snažnoi praktično.",
       "category": "Colors",
       "generated_at": "2026-12-29T17:42:08.295845"
+    },
+    {
+      "english": "It's pouring rain, right now.",
+      "bosnian": "Sada lije kao iz kabla.",
+      "transliteration": "Sada lije kao iz kabla.",
+      "category": "Weather",
+      "generated_at": "2026-12-30T02:22:14.827034"
+    },
+    {
+      "english": "The sky is clear and blue.",
+      "bosnian": "Nebo je čisto i plavo.",
+      "transliteration": "Nebo je čistoi plavo.",
+      "category": "Weather",
+      "generated_at": "2026-12-30T02:22:14.827048"
+    },
+    {
+      "english": "We have strong winds today.",
+      "bosnian": "Danas imamo jak vjetar.",
+      "transliteration": "Danas imamo jak vjetar.",
+      "category": "Weather",
+      "generated_at": "2026-12-30T02:22:14.827050"
     }
   ],
-  "last_updated": "2026-12-29T17:42:08.295847"
+  "last_updated": "2026-12-30T02:22:14.827053"
 }
