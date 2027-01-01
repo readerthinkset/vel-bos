@@ -28902,7 +28902,28 @@
       "transliteration": "Nadam se da uzivate u svakom trenutku zajedno.",
       "category": "Holidays",
       "generated_at": "2027-01-01T10:31:04.293717"
+    },
+    {
+      "english": "Keep going, you’ll get it soon.",
+      "bosnian": "Nastavi dalje, uskoro ćeš shvatiti.",
+      "transliteration": "Nasta-vi da-lje, u-sko-ro ćeš shva-ti-ti",
+      "category": "Perseverance",
+      "generated_at": "2027-01-01T17:52:56.100943"
+    },
+    {
+      "english": "It’s okay, try again with calm.",
+      "bosnian": "Nije problem, probaj opet mirno.",
+      "transliteration": "Ni-je pro-blem, pro-baj o-peet mir-no",
+      "category": "Perseverance",
+      "generated_at": "2027-01-01T17:52:56.100960"
+    },
+    {
+      "english": "Even if you slip, continue.",
+      "bosnian": "I ako pogriješiš, nastavi dalje.",
+      "transliteration": "I a-ko po-gri-je-šiš, na-sta-vi da-lje",
+      "category": "Perseverance",
+      "generated_at": "2027-01-01T17:52:56.100963"
     }
   ],
-  "last_updated": "2027-01-01T10:31:04.293719"
+  "last_updated": "2027-01-01T17:52:56.100965"
 }
