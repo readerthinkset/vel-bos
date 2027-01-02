@@ -28965,7 +28965,28 @@
       "transliteration": "Traži pomoć, i ne stidi se.",
       "category": "Growth",
       "generated_at": "2027-01-02T09:48:07.538036"
+    },
+    {
+      "english": "Morning traffic, we’ll move soon, okay?",
+      "bosnian": "Jutarnji promet, uskoro idemo, važi?",
+      "transliteration": "Yutarnji promet, uskoro idemo, važi?",
+      "category": "Time",
+      "generated_at": "2027-01-02T16:44:35.229377"
+    },
+    {
+      "english": "We have time, take a deep breath.",
+      "bosnian": "Imamo vremena, udahni duboko.",
+      "transliteration": "Imamo vremena, udahni duboko.",
+      "category": "Time",
+      "generated_at": "2027-01-02T16:44:35.229389"
+    },
+    {
+      "english": "In a moment, the call starts.",
+      "bosnian": "Za čas, počinje poziv.",
+      "transliteration": "Za čas, počinje poziv.",
+      "category": "Time",
+      "generated_at": "2027-01-02T16:44:35.229391"
     }
   ],
-  "last_updated": "2027-01-02T09:48:07.538038"
+  "last_updated": "2027-01-02T16:44:35.229393"
 }
